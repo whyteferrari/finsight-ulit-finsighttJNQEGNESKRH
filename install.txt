@@ -1,0 +1,4 @@
+npx expo install @react-native-community/datetimepicker
+npm install @react-navigation/native
+npm install @react-navigation/native-stack
+npm install express mysql2 bcrypt cors body-parser nodemailer react-native-radio-buttons-group @expo/vector-icons react-native-screens react-native-dropdown-pickerexpo install react-native-gesture-handlernpx expo install expo-linear-gradient
